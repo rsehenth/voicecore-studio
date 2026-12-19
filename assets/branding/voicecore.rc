@@ -1,0 +1,2 @@
+// Executable icon (the official VoiceCore Studio .ico). JUCE's own icon converter cannot read it.
+IDI_ICON1 ICON "voicecore.ico"

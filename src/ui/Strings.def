@@ -1,0 +1,140 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Every user-facing string of the interface: VC_STR(id, en-US, pt-BR).
+// To add a language: add a column to every entry (and to the VC_STR macros) and a Language entry in Strings.cpp.
+// {0}, {1}... are positional arguments filled by tr(Str, {...}).
+
+// Header
+VC_STR(presetNone, "No preset", "Sem preset")
+VC_STR(presetsPending, "Presets arrive with the DSP stage. There is nothing to load yet.",
+       "Os presets chegam com a etapa de DSP. Ainda não há nada para carregar.")
+VC_STR(settings, "Settings", "Configurações")
+VC_STR(engineIdle, "Engine stopped", "Motor parado")
+VC_STR(engineOpening, "Opening endpoints", "Abrindo endpoints")
+VC_STR(engineRunning, "Engine running", "Motor ativo")
+VC_STR(engineRecovering, "Waiting for selected endpoints", "Aguardando endpoints selecionados")
+VC_STR(engineFailed, "Engine failed", "Falha no motor")
+VC_STR(start, "Start", "Iniciar")
+VC_STR(stop, "Stop", "Parar")
+VC_STR(startTip, "Start the audio engine with the selected route.", "Inicia o motor de áudio com a rota selecionada.")
+VC_STR(stopTip, "Stop the audio engine.", "Para o motor de áudio.")
+
+// Routing
+VC_STR(microphone, "Microphone", "Microfone")
+VC_STR(mainOutput, "Main output", "Saída principal")
+VC_STR(monitorOutput, "Monitor output", "Saída de monitor")
+VC_STR(refresh, "Refresh", "Atualizar")
+VC_STR(refreshDevices, "Refresh devices", "Atualizar dispositivos")
+VC_STR(selectMic, "Select microphone", "Selecionar microfone")
+VC_STR(selectMain, "Select physical or virtual output", "Selecionar saída física ou virtual")
+VC_STR(selectMonitor, "Select a distinct physical output", "Selecionar saída física distinta")
+VC_STR(virtualTag, "virtual", "virtual")
+
+// Channel strips
+VC_STR(micTitle, "MICROPHONE", "MICROFONE")
+VC_STR(outTitle, "OUTPUT", "SAÍDA")
+VC_STR(monTitle, "MONITOR", "MONITOR")
+VC_STR(inputLevel, "Input level", "Nível de entrada")
+VC_STR(inputGain, "Input gain", "Ganho de entrada")
+VC_STR(outputLevel, "Output level", "Nível de saída")
+VC_STR(monitorVolume, "Monitor volume", "Volume do monitor")
+VC_STR(peak, "Peak", "Pico")
+VC_STR(gainPending, "No gain stage in the engine yet. The meter shows the real signal level.",
+       "O motor ainda não possui estágio de ganho. O medidor mostra o nível real do sinal.")
+VC_STR(mute, "MUTE", "MUTE")
+VC_STR(muteTip, "Silences the signal sent to every output. Microphone and output Mute are the same engine switch.",
+       "Silencia o sinal enviado a todas as saídas. O Mute do microfone e o da saída são a mesma chave do motor.")
+VC_STR(headphones, "HEADPHONES", "FONES")
+VC_STR(headphonesTip, "Hear your own voice in the headphones. The main output (OBS, Discord...) is not affected.",
+       "Ouça sua própria voz nos fones. A saída principal (OBS, Discord...) não é afetada.")
+VC_STR(headphonesLocked, "Stop the engine and enable monitoring before starting to route the monitor output.",
+       "Pare o motor e ative o monitoramento antes de iniciar para rotear a saída de monitor.")
+VC_STR(limiter, "Limiter", "Limitador")
+VC_STR(limiterPending, "The engine has no limiter yet.", "O motor ainda não possui limitador.")
+
+// Voice sections
+VC_STR(timbre, "Timbre", "Timbre")
+VC_STR(processing, "Processing", "Processamento")
+VC_STR(dspPendingBanner, "Pending DSP stage", "Aguardando etapa de DSP")
+VC_STR(dspPending, "Not available yet: this DSP effect arrives in a later stage.",
+       "Indisponível: este efeito DSP chega em uma etapa futura.")
+VC_STR(bass, "Bass", "Graves")
+VC_STR(mids, "Mids", "Médios")
+VC_STR(treble, "Treble", "Agudos")
+VC_STR(brightness, "Brightness", "Brilho")
+VC_STR(pitch, "Pitch", "Pitch")
+VC_STR(formant, "Formant", "Formant")
+VC_STR(bassBoost, "Bass Boost", "Bass Boost")
+VC_STR(compressor, "Compressor", "Compressor")
+VC_STR(gate, "Gate", "Gate")
+VC_STR(deesser, "De-esser", "De-esser")
+VC_STR(reverb, "Reverb", "Reverb")
+
+// Footer
+VC_STR(sampleRate, "Sample rate", "Taxa de amostragem")
+VC_STR(buffer, "Buffer", "Buffer")
+VC_STR(cpu, "CPU", "CPU")
+VC_STR(latency, "Latency", "Latência")
+VC_STR(diagnostics, "Diagnostics", "Diagnóstico")
+VC_STR(footerLatencyTip, "Estimated latency of the main output.", "Latência estimada da saída principal.")
+VC_STR(footerCpuTip, "CPU use of the whole VoiceCore Studio process.", "Uso de CPU de todo o processo do VoiceCore Studio.")
+
+// Settings dialog
+VC_STR(language, "Language", "Idioma")
+VC_STR(captureChannel, "Capture channel", "Canal de captura")
+VC_STR(bufferRequest, "Requested buffer at 48 kHz", "Buffer solicitado a 48 kHz")
+VC_STR(channelMono, "Average of 1 and 2 / mono", "Média de 1 e 2 / mono")
+VC_STR(channelN, "Channel {0}", "Canal {0}")
+VC_STR(framesN, "{0} frames", "{0} frames")
+VC_STR(settingsLocked, "Stop the engine to change the audio settings.",
+       "Pare o motor para alterar as configurações de áudio.")
+VC_STR(languageTip, "Interface language. Changes apply immediately and are saved.",
+       "Idioma da interface. A alteração é aplicada imediatamente e salva.")
+VC_STR(captureChannelTip, "Mono averages channels 1 and 2; Channel N selects one input channel.",
+       "Mono faz a média dos canais 1 e 2; Canal N seleciona um canal de entrada.")
+VC_STR(bufferTip, "Requested WASAPI period in frames at 48 kHz. The endpoint may use a different effective period.",
+       "Período WASAPI solicitado em frames a 48 kHz. O endpoint pode usar um período efetivo diferente.")
+VC_STR(monitorVolumeTip, "Adjusts the monitor level without affecting the main output.",
+       "Ajusta o volume do monitor sem afetar a saída principal.")
+
+// Messages
+VC_STR(enumFailed, "Device enumeration failed. Refresh the devices.", "A enumeração falhou. Atualize os dispositivos.")
+VC_STR(selectMonitorFirst, "Select a physical output for the monitor.", "Selecione uma saída física para o monitor.")
+VC_STR(startFailed, "Failed to start. Check the endpoints and try again.",
+       "Falha ao iniciar. Confira os endpoints e tente novamente.")
+VC_STR(errInput, "Selected microphone unavailable.", "Microfone selecionado indisponível.")
+VC_STR(errMain, "Selected output unavailable.", "Saída selecionada indisponível.")
+VC_STR(errLoop, "Route blocked: feedback to the same virtual device.", "Rota bloqueada: retorno para o mesmo dispositivo virtual.")
+VC_STR(errMonitor, "Monitor output unavailable.", "Saída de monitor indisponível.")
+VC_STR(errMonitorDistinct, "Use a distinct physical output for monitoring.", "Use uma saída física distinta para monitorar.")
+VC_STR(checkChannel, "check the selected channel", "confira o canal selecionado")
+VC_STR(monitorOff, "monitor off", "monitor desligado")
+VC_STR(stageCatalog, "Enumeration", "Enumeração")
+VC_STR(stageRoute, "Routing", "Roteamento")
+VC_STR(stageCapture, "Capture", "Captura")
+VC_STR(stageMonitor, "Monitor", "Monitor")
+VC_STR(stageWait, "WASAPI events", "Eventos WASAPI")
+
+// Diagnostics window
+VC_STR(diagTitle, "Audio diagnostics", "Diagnóstico de áudio")
+VC_STR(diagEngine, "Engine 48,000 Hz float32 mono  ·  WASAPI shared event mode",
+       "Motor 48.000 Hz float32 mono  ·  WASAPI compartilhado por eventos")
+VC_STR(diagStream, "{0}  ·  {1} Hz  /  {2} channels  ·  {3} frames ({4} ms)  ·  buffer {5}",
+       "{0}  ·  {1} Hz  /  {2} canais  ·  {3} frames ({4} ms)  ·  buffer {5}")
+VC_STR(diagDefaultPeriod, "  ·  default period", "  ·  período padrão")
+VC_STR(diagCapture, "Capture", "Captura")
+VC_STR(diagMain, "Main", "Principal")
+VC_STR(diagMonitor, "Monitor", "Monitor")
+VC_STR(diagCpu, "Process CPU {0}%  ·  audio thread {1}% of one core  ·  MMCSS {2}",
+       "CPU do processo {0}%  ·  thread de áudio {1}% de um núcleo  ·  MMCSS {2}")
+VC_STR(diagActive, "active", "ativo")
+VC_STR(diagMemory, "Private memory {0} MiB  ·  resident {1} MiB", "Memória privada {0} MiB  ·  residente {1} MiB")
+VC_STR(diagLatency, "Estimated latency  ·  main {0} ms  /  monitor {1} ms",
+       "Latência estimada  ·  principal {0} ms  /  monitor {1} ms")
+VC_STR(diagCallback, "{0} p50/p95/p99/max {1}/{2}/{3}/{4} µs  ·  {5}% p99  ·  late {6}",
+       "{0} p50/p95/p99/máx {1}/{2}/{3}/{4} µs  ·  {5}% p99  ·  atrasos {6}")
+VC_STR(diagQueues, "Queues cap/mon {0}/{1} frames  ·  drift {2}/{3} ppm",
+       "Filas cap/mon {0}/{1} frames  ·  deriva {2}/{3} ppm")
+VC_STR(diagUnder, "Under/over {0}/{1}  ·  silence/discarded frames {2}/{3}",
+       "Under/over {0}/{1}  ·  frames silêncio/descartados {2}/{3}")
+VC_STR(diagFaults, "Faults cap/render {0}/{1}  ·  attempts/recoveries {2}/{3}  ·  clips {4}",
+       "Falhas cap/render {0}/{1}  ·  tentativas/retomadas {2}/{3}  ·  clips {4}")

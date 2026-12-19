@@ -1,0 +1,14 @@
+﻿Engine running
+Engine 48,000 Hz float32 mono  ·  WASAPI shared event mode
+Capture  ·  48000 Hz  /  2 channels  ·  336 frames (7.00 ms)  ·  buffer 738
+Main  ·  48000 Hz  /  2 channels  ·  256 frames (5.33 ms)  ·  buffer 562
+Monitor  ·  48000 Hz  /  2 channels  ·  480 frames (10.00 ms)  ·  buffer 1056
+Process CPU 0.76%  ·  audio thread 1.13% of one core  ·  MMCSS active
+Private memory 105.4 MiB  ·  resident 93.6 MiB
+Estimated latency  ·  main 15.06 ms  /  monitor 32.90 ms
+Capture p50/p95/p99/max 10/15/15/43.1 µs  ·  0.5% p99  ·  late 0
+Main p50/p95/p99/max 15/35/45/122.2 µs  ·  1.0% p99  ·  late 0
+Monitor p50/p95/p99/max 20/40/60/146 µs  ·  1.0% p99  ·  late 0
+Queues cap/mon 711/844 frames  ·  drift -90.2905/64.6767 ppm
+Under/over 0/0  ·  silence/discarded frames 2496/0
+Faults cap/render 0/0  ·  attempts/recoveries 0/0  ·  clips 0
